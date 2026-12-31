@@ -41,7 +41,7 @@ It works on its own, beside LangChain, LlamaIndex and other loaders, and as an [
 
 **Learn more**
 
-- [Website](https://complydoc.io/) and [benchmarks](https://complydoc.io/benchmarks/)
+- [Website](https://complydoc.io/) and [models](https://complydoc.io/models/)
 - [Documentation](https://complydoc.io/docs/)
 - [Changelog](https://github.com/complydoc/complydoc/blob/main/CHANGELOG.md)
 - [Issues](https://github.com/complydoc/complydoc/issues) and [discussions](https://github.com/complydoc/complydoc/discussions)
